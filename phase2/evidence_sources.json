@@ -1,0 +1,52 @@
+[
+  {
+    "file": "aakash-neet-2025-code-48-biology.pdf",
+    "reference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Aakash-NEET-2025-Question_Paper_and_Solution_Biology_Code-48.pdf",
+    "sha256": "85b245dd2a5770b9dc1dc1ac54d5d14a48cb6db67105e479fa1826e7a0fefefa"
+  },
+  {
+    "file": "aakash-neet-2025-code-48-chemistry.pdf",
+    "reference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Aakash-NEET-2025-Question_Paper_and_Solution_Chemistry_Code-48.pdf",
+    "sha256": "f2080e8a0f3f45345449610d83200f55a46047fd59fc313abcf216c12f5bfdcf"
+  },
+  {
+    "file": "nmc-neet-2026-syllabus.pdf",
+    "reference": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf",
+    "sha256": "8b16375b6143a29743d3392915bbed0f886d3764f2f2d17932faa0b852a3a089"
+  },
+  {
+    "file": "nta-2024-main-revised.pdf",
+    "reference": "https://nta.ac.in/Download/Notice/Notice_20240726171027.pdf",
+    "sha256": "825de227fc838c7e8ef571cc531a0ebf7c7d4984ddedab0329a3ab2b0c540ab9"
+  },
+  {
+    "file": "nta-2025-final.pdf",
+    "reference": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/06/2025061450.pdf",
+    "sha256": "0f39fa779ce75ef5dd0767c4ad0dda26b46a3f821d7ea11bc6b5965e1e42c98a"
+  },
+  {
+    "file": "nta-2026-re-final.pdf",
+    "reference": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716131467523.pdf",
+    "sha256": "acd37170b16b43fbc23d560f897bb896f650638d35be9cadcf61910f5e79dc35"
+  },
+  {
+    "file": "nta-neet-2024-code-t1.pdf",
+    "reference": "https://nta.ac.in/Download/ExamPaper/Paper_20250124132822.pdf",
+    "sha256": "1d6b4be1305ce0be6d3423ce2240916f9f4f210e8f18c61149d94281d9cee5e3"
+  },
+  {
+    "file": "nta-neet-2025-code-48.pdf",
+    "reference": "https://nta.ac.in/Download/ExamPaper/Paper_20251004204701_b008f0fd.pdf",
+    "sha256": "f7a45c960ede2f29d81df2d6fa789391872668cd71121780a861a04a53edad87"
+  },
+  {
+    "file": "nta-neet-2026-code-70.pdf",
+    "reference": "https://nta.ac.in/Download/ExamPaper/Paper_20260623155453.pdf",
+    "sha256": "2ff7cdefe92d043587554e0fb84b128012b9a3876cfbbb4186a5dee997d7358f"
+  },
+  {
+    "file": "pw-neet-2026-re-code-70-english.pdf",
+    "reference": "https://static.pw.live/5eb393ee95fab7468a79d189/7313ba05-f544-4f5a-8b30-157bcc8b6673.pdf",
+    "sha256": "995d87702739d8f673462405d94d4cd22f752c7732452dceb57c87950ebd8585"
+  }
+]

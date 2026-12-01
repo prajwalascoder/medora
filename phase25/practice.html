@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEET image practice</title>
+<style>
+  :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #153036; background: #f0f5f4; }
+  body { max-width: 56rem; padding: 1rem; margin: auto; }
+  main { border: 1px solid #aec7c4; background: #fff; border-radius: 1rem; padding: clamp(.8rem, 3vw, 1.5rem); }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); margin: 0 0 .7rem; }
+  label, legend { font-weight: 600; }
+  select, button { font: inherit; min-height: 2.75rem; padding: .35rem .65rem; }
+  select { max-width: 100%; }
+  button { border: 1px solid #164841; border-radius: .4rem; background: #164841; color: #fff; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: default; }
+  :focus-visible { outline: 3px solid #0b67b8; outline-offset: 3px; }
+  .controls { display: flex; gap: .6rem 1rem; flex-wrap: wrap; align-items: center; margin: .9rem 0; }
+  .scan { overflow: auto; border: 1px solid #c0cece; background: #f7f9f9; padding: .4rem; }
+  figure { margin: 0 0 .75rem; }
+  figure:last-child { margin: 0; }
+  img { display: block; width: var(--zoom, 100%); max-width: none; height: auto; background: white; }
+  figcaption, small { color: #365353; }
+  fieldset { border: 0; margin: 1rem 0; padding: 0; }
+  .choices { display: flex; gap: .55rem; flex-wrap: wrap; margin-top: .4rem; }
+  .choices label { min-width: 2.7rem; min-height: 2.7rem; display: grid; place-items: center; border: 1px solid #548078; border-radius: .4rem; cursor: pointer; }
+  .choices input { appearance: none; position: absolute; width: 1px; height: 1px; }
+  .choices label:has(:checked) { color: white; background: #164841; }
+  .choices label:has(:focus-visible) { outline: 3px solid #0b67b8; outline-offset: 3px; }
+  [hidden] { display: none; }
+</style>
+<main>
+  <h1>NEET image practice</h1>
+  <div class="controls">
+    <label for="questions">Historical question</label>
+    <select id="questions"></select>
+    <label for="zoom">Image zoom</label>
+    <input id="zoom" type="range" min="100" max="300" step="25" value="100">
+    <output for="zoom" id="zoom-value">100%</output>
+  </div>
+  <p id="source"></p>
+  <div class="scan" id="question-images" tabindex="0" aria-label="Original question images"></div>
+  <form id="response">
+    <fieldset>
+      <legend>Select an answer</legend>
+      <div class="choices" id="choices"></div>
+    </fieldset>
+    <button type="submit" disabled>Check answer</button>
+  </form>
+  <p id="feedback" role="status"></p>
+  <section id="solution" hidden>
+    <h2>Original worked solution</h2>
+    <div class="scan" id="solution-images" tabindex="0" aria-label="Original solution images"></div>
+  </section>
+</main>
+<script>
+const get = selector => document.querySelector(selector);
+const selector = get("#questions");
+const form = get("#response");
+const submit = form.querySelector("button");
+const feedback = get("#feedback");
+let active;
+
+async function request(path, options) {
+  const response = await fetch(path, options);
+  if (!response.ok) throw new Error("The local preview could not load this item.");
+  return response.json();
+}
+function figures(container, segments, type) {
+  container.replaceChildren();
+  segments.forEach((asset, i) => {
+    const figure = document.createElement("figure");
+    const image = document.createElement("img");
+    const caption = document.createElement("figcaption");
+    const params = new URLSearchParams({path: asset.path});
+    if (asset.token) params.set("token", asset.token);
+    image.src = "/image?" + params;
+    image.alt = type + " image " + (i + 1) + " from page " + asset.page;
+    caption.textContent = "Source page " + asset.page;
+    figure.append(image, caption);
+    container.append(figure);
+  });
+}
+async function show() {
+  active = null;
+  submit.disabled = true;
+  feedback.textContent = "";
+  get("#solution").hidden = true;
+  get("#solution-images").replaceChildren();
+  get("#question-images").replaceChildren();
+  get("#choices").replaceChildren();
+  const id = selector.value;
+  const item = await request("/api/item?" + new URLSearchParams({id}));
+  if (id !== selector.value) return;
+  active = item.id;
+  get("#source").textContent = item.source_pdf + " · Question " + item.question_number;
+  figures(get("#question-images"), item.segments, "Question");
+  for (const choice of item.option_controls) {
+    const input = document.createElement("input");
+    input.type = "radio"; input.name = "choice"; input.value = choice.id;
+    const label = document.createElement("label");
+    label.append(input, choice.id);
+    get("#choices").append(label);
+  }
+}
+function displayError(error) { feedback.textContent = error.message; }
+selector.addEventListener("change", () => show().catch(displayError));
+get("#zoom").addEventListener("input", event => {
+  const value = event.target.value + "%";
+  document.documentElement.style.setProperty("--zoom", value);
+  get("#zoom-value").value = value;
+});
+form.addEventListener("change", () => { submit.disabled = !active; });
+form.addEventListener("submit", async event => {
+  event.preventDefault();
+  const id = active, choice = new FormData(form).get("choice");
+  if (!id || !choice) return;
+  submit.disabled = true;
+  try {
+    const result = await request("/api/grade", {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({id, choice})});
+    if (active !== id) return;
+    const key = result.answer_status === "official_verified" ? "Official key" :
+      result.answer_status === "independently_calculated" ? "Independent review" : "Publisher key";
+    feedback.textContent = (result.correct ? "Correct." : "Incorrect.") + " " + key + " · " +
+      result.accepted_options.join(", ");
+    figures(get("#solution-images"), result.solution_images, "Solution");
+    get("#solution").hidden = !result.solution_images.length;
+  } catch (error) {
+    if (active === id) { displayError(error); submit.disabled = false; }
+  }
+});
+request("/api/items").then(items => {
+  for (const item of items.sort((a, b) => b.year - a.year || a.session.localeCompare(b.session) ||
+                                a.question_number - b.question_number)) {
+    selector.add(new Option([item.exam, item.year, item.session, "Q" + item.question_number].join(" · "), item.id));
+  }
+  const requested = new URLSearchParams(location.search).get("id");
+  if (requested && items.some(item => item.id === requested)) selector.value = requested;
+  if (items.length) return show();
+  feedback.textContent = "No questions are available for image practice.";
+}).catch(displayError);
+</script>

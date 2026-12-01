@@ -1,0 +1,158 @@
+# Paper question prefix, original number, syllabus taxon, supporting text, review rationale
+main	16	p15-01	microwaves	Matching parts of the electromagnetic spectrum to their production sources.
+main	18	p16-01	concave lens	Ray construction and principal focus for a concave lens.
+main	34	p05-01	flywheel	Angular kinematics of a rigid body's rotation about a fixed axis.
+main	37	p19-01	ideal diode	Conduction and voltage drop in a semiconductor diode.
+main	43	p16-02	interference and diffraction	Energy patterns in interference and diffraction.
+main	46	c20-01	phthalein dye test	Qualitative laboratory test for a functional group.
+main	52	c19-01	secondary structure of DNA/RNA	Structure of the nucleic acid biomolecules DNA and RNA.
+main	60	c12-01	ambidentate ligand	Classification of ligands by their coordination sites.
+main	85	c13-01	Lassaigne's test	Detection of elements in organic compounds by sodium fusion.
+main	86	c14-01	parent hydrocarbon	IUPAC parent-chain selection, numbering and substituent nomenclature.
+main	93	b01-04	cyclostomes	Grouping Petromyzon by features of cyclostomes.
+main	94	b01-04	Osteichthyes	Recognition of the bony-fish class within vertebrate classification.
+main	96	b01-04	flightless bird	Recognition of a bird using its locomotor and adaptive features.
+main	97	b10-03	species-level diversity	Bioprospecting as an economic use of biological diversity.
+main	98	b10-03	sixth extinction	Mass extinction and the contemporary rate of biodiversity loss.
+main	99	b10-03	habitat loss	Examples of habitat loss and extinction in biodiversity conservation.
+main	101	b10-03	Evil Quartet	Causes of biodiversity loss and species extinction.
+main	105	b03-02	amino acids	Classification and chemical properties of amino acids.
+main	106	b03-02	proteolytic enzyme	Matching biological molecules and metabolites to their categories or functions.
+main	109	b09-02	Bacillus thuringiensis	Bt crop protection and the insect targets of cry genes.
+main	113	b09-01	DNA separation	Methods for separating, visualizing and isolating DNA fragments.
+main	119	b01-04	Molluscs	Comparative respiratory structures used to distinguish animal groups.
+main	121	b03-01	ribosomal RNA synthesis	The nucleolus as a cell structure associated with rRNA synthesis.
+main	131	b07-03	Evolution of human	The sequence of species in human evolution.
+main	133	b05-03	juxtaglomerular apparatus	Anatomy of a nephron and its specialized regulatory apparatus.
+main	137	b06-02	foetus	Developmental milestones during human pregnancy.
+main	140	b05-04	human endoskeleton	Structural features of the human skeleton and its joints.
+main	147	b07-02	packaging of DNA helix	Histones and DNA packaging as part of molecular genetics.
+main	149	b02-01	root hairs	Zones of the root and the origin of root hairs.
+main	152	b02-01	Solanaceae	Floral traits used to identify the Solanaceae family.
+main	159	b04-01	Calvin pathway	Energy and reducing-power requirements of photosynthetic carbon fixation.
+main	160	b04-03	phase of elongation	Cellular traits of the elongation phase of plant growth.
+main	162	b04-03	Heterophyllous development	Developmental plasticity and heterophylly in plants.
+main	165	b07-01	sex-determination in honeybees	Haplodiploid sex determination as an inheritance pattern.
+main	166	b07-01	beta globin	Mendelian inheritance illustrated through sickle-cell anaemia.
+main	169	b07-01	haploid cells divide mitotically	Male honeybee gamete formation within haplodiploid inheritance.
+main	175	b06-01	triploid cell	Ploidy of angiosperm cells after double fertilization.
+main	176	b06-01	types of pollination	Pollination categories and the genetic source of pollen.
+main	178	b02-03	male frogs	Anatomical traits that distinguish male frogs.
+main	179	b02-03	frog's anatomy	Internal anatomy and organ systems of the frog.
+re_examination	48	c17-02	aldol condensation	Aldol condensation and product recognition in carbonyl chemistry.
+re_examination	84	c01-01	decimal point	Rounding and numerical precision in basic chemical calculations.
+re_examination	91	b01-04	Reptilia	Comparative characteristics of the reptile class.
+re_examination	92	b01-04	chordates	Diagnostic characteristics of the phylum Chordata.
+re_examination	96	b01-02	mad cow disease	Prions as unconventional infectious agents in biological classification.
+re_examination	98	b01-02	fungi and algae	Symbiotic association of fungi and algae in lichens.
+re_examination	99	b01-02	prokaryote	Distinguishing prokaryotic kingdoms from fungi.
+re_examination	100	b03-02	starch	Matching biomolecules to their biological functions.
+re_examination	101	b03-02	percentage weight of the human body	Elemental composition of living matter.
+re_examination	102	b09-02	Bt toxin	Activation of Bt protoxin in the context of crop protection.
+re_examination	103	b09-01	isolate genetic material	Cell disruption during isolation of DNA in biotechnology.
+re_examination	105	b09-01	Plasmids	Autonomous replication and extrachromosomal location of plasmids.
+re_examination	106	b09-01	PCR cycle	Annealing as a stage of the polymerase chain reaction.
+re_examination	110	b02-03	frogs respire	Aquatic cutaneous respiration in frog anatomy.
+re_examination	114	b03-01	mitochondrial inner membrane	Internal compartments of the mitochondrion.
+re_examination	115	b03-01	Cell theory	Development and attribution of cell theory.
+re_examination	116	b03-01	xanthophyll	Plastid classification by the pigments they store.
+re_examination	121	b05-06	pituitary gland	Pituitary anatomy and hormone secretion.
+re_examination	123	b05-06	acromegaly	Matching endocrine hormones with their physiological effects.
+re_examination	127	b07-03	Modern Homo sapiens	Origin and dispersal in human evolution.
+re_examination	130	b07-03	bat forelimbs	Homology of human and bat forelimbs as evolutionary evidence.
+re_examination	133	b08-01	post-surgery patients	Clinical use of morphine in the chapter on drugs and human health.
+re_examination	135	b08-01	Plasmodium	Malaria and the Plasmodium parasite.
+re_examination	137	b06-02	zona pellucida	Structure of the secondary oocyte released during ovulation.
+re_examination	138	b06-02	male reproductive system	Anatomical components of the human male reproductive system.
+re_examination	140	b06-02	Sperm motility	Structure and function of the human sperm cell.
+re_examination	141	b06-02	human placenta	Endocrine functions of the placenta in human pregnancy.
+re_examination	142	b05-04	bones in the lower limb	Order and anatomy of bones in the human lower limb.
+re_examination	143	b05-04	vertebral column	Structure of the human vertebral column.
+re_examination	145	b05-04	vertebrate column	Anatomical ordering of the vertebral regions.
+re_examination	146	b08-02	clot buster	Streptokinase as a beneficial microbial product.
+re_examination	148	b07-02	precursor mRNA	Transcription and the roles of RNA polymerases.
+re_examination	149	b02-01	Phyllotaxy	Arrangement of leaves on the stem in plant morphology.
+re_examination	151	b02-01	Solanaceae	Floral characters of an angiosperm family.
+re_examination	152	b05-05	central neural system	Components of the human central nervous system.
+re_examination	165	b01-03	gymnosperms	Reproductive characteristics and seed protection in gymnosperms.
+re_examination	166	b01-03	pteridophytes	Taxonomic placement of Sphenopsida within plant groups.
+re_examination	168	b07-01	Down's syndrome	Chromosomal disorders within the study of inheritance.
+re_examination	170	b06-03	assisted reproductive technology	Intracytoplasmic sperm injection as assisted reproduction.
+re_examination	175	b06-01	endosperm	Ploidy of angiosperm endosperm after double fertilization.
+re_examination	176	b06-01	bilobed angiosperm anther	Structure of the anther and its pollen-bearing lobes.
+re_examination	177	b02-03	frog nervous system	Cranial nerves in frog anatomy.
+re_examination	178	b01-01	taxonomic category above species	The rank of genus in the taxonomic hierarchy.
+re_examination	179	b01-01	taxonomic categories	Ordering ranks in the taxonomic hierarchy.
+re_examination	180	b01-01	mango classification	Mapping a species to its corresponding taxonomic ranks.
+# The following reviews used text checked against the original question crop.
+main	1	p14-02	resonance frequency	Resonance in a series alternating-current RLC circuit.
+main	8	p12-01	room heater	Electrical power of a resistive appliance at a changed voltage.
+main	9	p12-01	metre bridge	Balanced metre bridge and interchange of the galvanometer and source.
+main	11	p13-01	shunt required	Conversion of a moving-coil galvanometer into an ammeter.
+main	12	p12-01	square loop	Direct-current resistor network and equivalent resistance.
+main	15	p14-01	rectangular wire loop	Induced voltage from a conducting loop leaving a magnetic field.
+main	23	p03-01	mutually perpendicular forces	Combining forces and applying Newton's second law.
+main	27	p13-01	circular coil	Magnetic field and dipole moment of a current-carrying coil.
+main	28	p13-01	long straight solid wire	Magnetic field around a conductor with a distributed current.
+main	31	p10-01	simple pendulum	Time-dependence of the kinetic energy of a simple pendulum.
+main	36	p19-01	diodes are ideal	Using ideal diode conduction to analyze a circuit.
+main	39	p01-01	taken as unity	Distance expressed in a unit based on the speed of light.
+main	44	p10-02	travelling harmonic wave	Phase difference between positions on a travelling wave.
+main	45	p04-01	power of a crane	Work and mechanical power when a crane lifts a load.
+main	47	c14-01	are metamers	Recognizing metamerism among organic structures.
+main	50	c20-01	smell of vinegar	Qualitative analysis of an anion by its reaction with acid.
+main	51	c17-02	2,4-DNP reagent	Identification and oxidation behavior of a carbonyl compound.
+main	55	c03-01	one lone pair	Counting sigma bonds, pi bonds and lone electron pairs.
+main	61	c12-01	Trigonal bipyramidal	Matching coordination complexes to molecular geometries.
+main	62	c12-01	Type of isomerism	Matching coordination complexes to their isomerism types.
+main	66	c07-02	copper sulphate is electrolysed	Quantitative electrode deposition using Faraday's law.
+main	67	c07-02	emf of the half cell	Hydrogen electrode potential under nonstandard conditions.
+main	73	c18-01	reduce nitriles to primary amines	Preparation of primary amines by reduction of nitriles.
+main	79	c09-01	increasing metallic character	Ordering elements by changes in metallic character.
+main	83	c01-01	gaseous mixture at STP	Gas-volume stoichiometry for the reaction of carbon dioxide and carbon.
+main	84	c01-01	hydrogen atoms present	Using molar mass and composition to count atoms in a sample.
+main	89	c04-01	spontaneity of the reaction	Thermodynamic calculation of Gibbs energy and spontaneity.
+main	90	c04-01	internal energy of the system	First-law calculation of internal energy from heat and work.
+main	115	b05-02	eosinophils and lymphocytes	Differential count of white blood cells.
+main	116	b05-02	Rh grouping	Rhesus blood groups and maternal-fetal incompatibility.
+main	117	b05-01	across alveolar membrane	Ordering the stages of human respiration and gas exchange.
+main	120	b03-03	does not replicate its DNA	Matching activities to phases of the cell cycle.
+main	124	b03-01	cell membrane in eukaryotic cell	Composition and arrangement of eukaryotic cell membranes.
+main	125	b05-06	Produces anti-inflammatory reactions	Matching human endocrine hormones to their actions.
+main	130	b07-03	The dinosaurs suddenly disappeared	Timeline of animal and plant evolution through geological time.
+main	134	b08-01	life cycle of Plasmodium	Sequence of stages of the malaria parasite's life cycle.
+main	135	b08-01	Nicotine	Matching commonly misused drugs to their effects.
+main	138	b06-02	Perivitelline space	Ordering the layers and structures around the human ovum.
+main	143	b08-02	Swiss Cheese	Microbial fermentation in the production of Swiss cheese.
+main	146	b07-02	DNA fingerprinting	Ordering the steps of DNA fingerprinting using a VNTR probe.
+main	148	b07-01	sixth mutant codon	Single-gene inheritance illustrated by the sickle-cell beta globin mutation.
+main	154	b10-01	logistic population growth	Identifying the Verhulst-Pearl logistic growth equation.
+main	167	b07-01	grasshopper species	Chromosome number differences in grasshopper sex determination.
+main	172	b04-02	Respiratory Quotient	Calculating respiratory quotient from oxygen use and carbon dioxide production.
+re_examination	8	p12-01	positive temperature coefficient of resistance	Resistance changes with temperature in a direct-current circuit.
+re_examination	9	p17-01	photon and an electron	Comparing momenta of a photon and electron at the same energy.
+re_examination	12	p14-01	inductance of the solenoid	Self-inductance of a long solenoid.
+re_examination	24	p06-01	time-period of revolution	Kepler's period-radius relationship for a circular planetary orbit.
+re_examination	27	p09-01	polyatomic molecules	Heat-capacity ratio and molecular degrees of freedom.
+re_examination	31	p02-01	particle moving along a straight line	Average speed from a one-dimensional position function.
+re_examination	42	p01-01	Stefan-Boltzmann constant	Dimensional analysis of a combination of physical constants.
+re_examination	43	p01-01	Vernier calliper	Least count and zero error of a Vernier caliper.
+re_examination	44	p10-02	harmonic of an open-ended pipe	Comparing nodes of sound harmonics in open and closed pipes.
+re_examination	45	p04-01	coefficient of kinetic friction	Work done by a position-dependent friction force.
+re_examination	50	c19-01	peptides and proteins	Peptides and the structure of protein biomolecules.
+re_examination	57	c12-01	chloride is	Deriving a coordination compound formula from its name.
+re_examination	58	c12-01	facial and meridional isomers	Geometric isomerism in an octahedral coordination complex.
+re_examination	64	c11-01	transition metals have high melting points	Metallic bonding and melting points of transition elements.
+re_examination	65	c11-01	lanthanide ion	Number of unpaired electrons in lanthanide ions.
+re_examination	79	c09-01	first ionization enthalpy	Periodic trends and exceptions in first ionization enthalpy.
+re_examination	85	c01-01	amount of carbon dioxide evolved	Combustion stoichiometry and mass of a product.
+re_examination	94	b10-03	Amazonian rain forest	Relative species richness in groups of rainforest organisms.
+re_examination	95	b01-02	Plasmogamy	Stages of fungal sexual reproduction and spore formation.
+re_examination	111	b01-04	Sponges exchange	Gas exchange in sponges as a feature of Porifera.
+re_examination	125	b10-02	Energy flow from producers to consumers	Energy flow and ecological pyramids.
+re_examination	153	b10-03	Abingdon tortoise	Extinction in the context of invasive species and biodiversity loss.
+re_examination	154	b10-01	per-capita birth rate	Population size from per-capita births and deaths.
+re_examination	160	b04-01	photorespiration	Biochemical events in photorespiration.
+re_examination	161	b04-01	photosynthesis in green plants	Historical experiments on the inputs and products of photosynthesis.
+re_examination	164	b04-03	arithmetic growth rate	Quantifying arithmetic growth in a stem.
+re_examination	167	b07-01	Mendel observed that the F1	Mendelian inheritance of tall and dwarf phenotypes.

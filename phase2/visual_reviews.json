@@ -1,0 +1,57 @@
+[
+  {
+    "id": "neet-2026-re_examination-f0fb167f17ed52b7-001",
+    "source_sha256": "f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000",
+    "asset_sha256": [
+      "677b2f33ebefc87ad953d899b84faaac2465a03b38f287b6f6a5d4f6bf2f2078"
+    ],
+    "status": "complete",
+    "evidence": "Complete LCR expression, supplied component values and four choices are legible in the crop."
+  },
+  {
+    "id": "neet-2026-re_examination-f0fb167f17ed52b7-004",
+    "source_sha256": "f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000",
+    "asset_sha256": [
+      "81c13406a13b82cef98afcfb541170300052c4dd66e29842a11e238d76eaead5"
+    ],
+    "status": "complete",
+    "evidence": "The plotted axes and all four graph choices are visible with their labels."
+  },
+  {
+    "id": "neet-2026-re_examination-f0fb167f17ed52b7-007",
+    "source_sha256": "f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000",
+    "asset_sha256": [
+      "9ae76009169f3ba8d28074b53dd9525a348a4e8dc0f7a5eff31ff1ff06c0df3d",
+      "a7486fdf556eb00ba527615053da8577c5892132c14791bdddd137bec65af279"
+    ],
+    "status": "complete",
+    "evidence": "The first crop displays the stem, diagram and choices A/B. The second crop displays C/D."
+  },
+  {
+    "id": "neet-2026-re_examination-f0fb167f17ed52b7-039",
+    "source_sha256": "f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000",
+    "asset_sha256": [
+      "693b3f79b65964db0ac18e6391297c4dfb05906cb97b360af0efcd487383baf9"
+    ],
+    "status": "blocked",
+    "evidence": "Malformed source markup appears in the rendered statement itself."
+  },
+  {
+    "id": "neet-2026-re_examination-f0fb167f17ed52b7-048",
+    "source_sha256": "f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000",
+    "asset_sha256": [
+      "580efb425bd64d671d6b20bc60ddd0637e2f973fe976273853370efff34b9793"
+    ],
+    "status": "blocked",
+    "evidence": "The publisher QR overlay intersects the trailing statement text near the crop edge."
+  },
+  {
+    "id": "neet-2026-re_examination-f0fb167f17ed52b7-128",
+    "source_sha256": "f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000",
+    "asset_sha256": [
+      "4683098ae20c6dd01e21a0e5670a23bb36f877192e636e9068c196517e127a5f"
+    ],
+    "status": "complete",
+    "evidence": "Complete statement and four textual choices are visible and agree with the compared booklet wording."
+  }
+]

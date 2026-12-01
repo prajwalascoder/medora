@@ -1,0 +1,98 @@
+# Topic ID | Additional searchable aliases and scientific cues
+p01-01|dimensions of; units of; dimensional formula; dimensional correctness; dimensional consistency; propagation of uncertainty; reading of a vernier; significant digits; absolute uncertainty; percentage uncertainty; pitch of a screw
+p02-01|falls freely; falls from rest; stone falls freely; dropped from height; distance in successive seconds; distance travelled in the nth second; v-t graph; velocity varies with time; position-time graph; uniform retardation; relative velocity of train
+p02-02|missile is fired; angle of projection; maximum horizontal range; time of flight; horizontal projectile; direction of resultant; scalar triple product; component of a vector; dot product; cross product; centripetal force
+p03-01|apparent weight in elevator; tension in string; coefficient of kinetic friction; block on incline; Atwood machine; normal force; free body diagram; Newton second law; conservation of momentum; impulse momentum theorem
+p04-01|perfectly inelastic collision; rebound height; coefficient of restitution; work done by variable force; work against gravity; work-energy principle; kinetic energy lost; instantaneous power; elastic potential energy
+p05-01|torque about origin; position vector and force; moment of a force; N m torque; rolling without slipping; radius of gyration; conserve angular momentum; angular impulse; axis of rotation; centre of gravity
+p06-01|escape speed; orbital radius; geosynchronous satellite; planetary orbit; gravitational acceleration; acceleration due to gravity at depth; Kepler third law; gravitational field strength
+p07-01|stress strain ratio; elongation of wire; longitudinal stress; tangential stress; strain energy; elastic strain; tensile stress
+p07-02|hydrostatic pressure; pressure of a liquid column; volume flow rate; capillary tube; excess pressure across soap bubble; buoyancy; equation of continuity; Bernoulli equation; streamline; Torricelli theorem; float or sink
+p07-03|Wien displacement law; colour of heated object; thermal radiation; coefficient of linear expansion; phase change; thermal equilibrium; specific heat capacity; temperature gradient
+p08-01|heat engine efficiency; quasistatic process; first law; isochoric; work done on the gas; heat supplied to the gas; reversible adiabatic; entropy production; process p v
+p09-01|most probable speed; mean kinetic energy of molecule; Maxwell speed distribution; ideal monatomic gas; specific heat ratio; rms velocity; kinetic molecular theory
+p10-01|waveform of simple harmonic motion; oscillates with amplitude; restoring acceleration; pendulum clock; displacement versus time of oscillator; SHM phase; simple harmonic oscillation
+p10-02|transverse wave propagating; standing wave nodes; stationary wave antinode; frequency of beats; Doppler frequency; vibration of string; wave speed; speed of sound in air; resonance in pipe
+p11-01|electric field intensity; flux through a surface; Coulomb force; charge enclosed; uniform electric field; force between point charges; electric lines of force
+p11-02|parallel plate capacitor; capacitor plates; charged capacitor; equivalent capacitance; electrostatic potential energy; potential due to charge; stored energy in capacitor
+p12-01|convert galvanometer into voltmeter; galvanometer into ammeter; shunt resistance; meter bridge; metre bridge; resistors in series; resistors in parallel; resistance of wire; emf and internal resistance; Kirchhoff junction; electrical power in circuit
+p13-01|force on current carrying conductor; charged particle in magnetic field; Hall effect; Lorentz force; moving coil galvanometer; field on axis of current loop; magnetic force between wires
+p13-02|magnetic susceptibility; hysteresis loop; ferromagnetic domain; magnetic dipole in uniform field; magnetic moment of bar magnet; Curie point
+p14-01|wire loop rotated in magnetic field; motional emf; emf induced; change of magnetic flux; flux linkage; Faraday law of induction; Lenz law; inductor current decay
+p14-02|alternating emf; alternating voltage; LCR circuit; series RLC; RC phase angle; inductive reactance; impedance of circuit; power loss in AC circuit; peak alternating current; RMS current; step down transformer
+p15-01|displacement current density; electromagnetic spectrum; violet radiation; electromagnetic radiation wavelength; wave in dielectric medium; electric and magnetic field amplitudes
+p16-01|primary rainbow; secondary rainbow; total internal reflection; angle of minimum deviation; apparent depth; lensmaker formula; concave mirror; convex mirror; optical fibre; power of lens; spherical mirror equation
+p16-02|double slit; Young interference; fringe spacing; diffraction minimum; single slit; path difference; Brewster angle; Malus law; polarising sheet; polarizing sheet
+p17-01|photoelectron; de Broglie relation; associated wavelength; electron matter wave; photon momentum; stopping voltage; threshold frequency; kinetic energy of emitted electron; photoelectric current
+p18-01|Bohr radius; hydrogen spectrum; transition between orbits; Rydberg constant; excitation energy of hydrogen; scattering alpha particles; Thomson atom
+p18-02|mass defect; nuclear binding energy per nucleon; nuclear fusion; nuclear fission; radius of nucleus
+p19-01|p-n junction; depletion width; depletion region; zener breakdown; forward biased diode; reverse biased diode; truth table; logic circuit; NAND gate; diode rectifier
+p20-01|Vernier zero correction; micrometer screw gauge; zero error; spherometer readings
+p20-02|metre bridge experiment; determine resistivity using a metre bridge; focal length by parallax; focal length by u-v method; diode characteristic measurement
+px1-01|carrier wave amplitude; amplitude modulation; frequency modulation; signal bandwidth; line of sight communication
+px1-02|transistor as amplifier; common emitter amplifier; collector current; base current; emitter current; current gain of transistor
+px1-03|radioactive isotope; radioactive decay; activity of a radioactive sample; half life of an isotope; decay constant; alpha emission; beta decay; successive nuclear decays
+c01-01|percentage composition by mass; empirical formula; molecular formula; gram molecular mass; stoichiometric coefficient; mass of product formed; number of molecules; limiting reagent
+c02-01|nodal planes; radial nodes; orbital angular momentum; Hund rule; Pauli exclusion; azimuthal quantum number; de Broglie relation; associated wavelength; photoelectron threshold
+c03-01|isoelectronic species; lone pairs on central atom; covalent character; VSEPR geometry; hybridisation state; bond order; intermolecular hydrogen bond; shape of molecule; paramagnetic molecule
+c04-01|enthalpy of atomisation; standard enthalpy of formation; enthalpy of combustion; Hess law; entropy of universe; Gibbs free energy; thermochemical equation
+c05-01|isotonic solution; nonvolatile solute; colligative property; cryoscopic constant; ebullioscopic constant; vapour pressure lowering; freezing point depression; osmotic pressure; Henry constant; Raoult law
+c06-01|value of Kc; value of Kp; equilibrium constant in terms of pressure; degree of dissociation at equilibrium; equilibrium shifts; exothermic equilibrium
+c06-02|acidic buffer; basic buffer; buffer capacity; common ion effect; pH of mixture; Henderson Hasselbalch equation; solubility product; salt hydrolysis; dissociation constant of acid
+c07-01|disproportionation reaction; oxidation number; reducing agent; oxidising agent; balance redox reaction; oxidation state increases
+c07-02|electrode potential; standard reduction potential; electrochemical cell; cell emf; molar conductivity; equivalent conductance; conductivity cell constant; Faraday law of electrolysis; Nernst equation; Kohlrausch law
+c08-01|reaction rate constant; half life of a reaction; integrated rate law; pseudo first order; molecularity of reaction; activation barrier; Arrhenius plot
+c09-01|ionic radii; radius of cation; radius of anion; first ionisation enthalpy; ionization energy; periodic trend; electron affinity; isoelectronic ions
+c10-01|first element of a group; anomalous behaviour of first element; inert pair effect; group 15 elements; group 16 hydrides; group 17 elements; noble gas configuration
+c11-01|lanthanoid contraction; spin only magnetic moment; transition metal ion; actinoid contraction; potassium dichromate; potassium permanganate
+c12-01|minimum conductance of complex; coordination isomer; linkage isomerism; ligand field splitting; crystal field stabilization; spectrochemical series; chelating ligand; coordination entity; Werner theory
+c13-01|Lassaigne test; sodium fusion extract; purification of organic compound; fractional distillation; differential extraction; column chromatography
+c14-01|carbocation intermediate; hyperconjugation; inductive effect; optical activity; meso compound; tautomer; IUPAC nomenclature; electrophile and nucleophile
+c15-01|aromatic radical; cyclic conjugation; aromaticity; Huckel rule; ozone cleavage of alkene; ozonolysis; Markovnikov addition
+c16-01|nucleophilic substitution of alkyl halide; alkyl bromide; chlorobenzene; Wurtz reaction; Finkelstein reaction; elimination of alkyl halide
+c17-01|Lucas test; Reimer Tiemann; Williamson synthesis; phenol acidity; dehydration of alcohol; ether cleavage
+c17-02|Aldol condensation; Cannizzaro reaction; Tollens test; Fehling solution; carbonyl compound; carboxylic acid acidity; HVZ reaction; soda lime decarboxylation
+c18-01|nitrous acid test; primary aliphatic amine; Hinsberg test; carbylamine reaction; aniline basicity; benzene diazonium; Gabriel synthesis
+c19-01|reducing sugar; peptide linkage; protein denaturation; nucleotide structure; polysaccharide hydrolysis; glucose pyranose
+c20-01|qualitative salt analysis; confirmatory test; titration endpoint; phenolphthalein indicator; standardisation of solution
+cx1-02|solid sol; dispersion medium; dispersed phase; colloidal system; gold number; electrophoresis of colloid; lyophilic colloid; coagulation value; heterogeneous catalysis
+cx1-03|repeat unit of polymer; monomer of; addition polymerisation; condensation polymerisation; Buna S; artificial rubber; nylon 6 6
+cx1-05|calcination reaction; roasting of ore; froth flotation; Ellingham diagram; electrolytic refining; zone refining
+cx1-07|barium peroxide; alkali metals; alkaline earth metal; plaster of Paris; washing soda; biological importance of magnesium and calcium
+b01-01|nomenclature of species; taxonomic rank; binomial system; holotype specimen; taxonomic hierarchy
+b01-02|mycoplasma; archaebacteria; eubacteria; dinoflagellates; diatoms; fungal spores; basidiomycetes; ascomycetes; viroids; lichen symbiosis
+b01-03|bryophyte sporophyte; pteridophyte; gymnosperm; heterospory; Pinus ovule; moss protonema; alternation of generations
+b01-04|radial symmetry; pseudocoelom; diploblastic; coelenterates; notochord; water vascular system; pseudocoelomate; choanocytes; cnidoblast
+b02-01|axile placentation; marginal placentation; floral formula; aestivation; adventitious root; monocot stem; stem modification; vexillary
+b02-02|vascular bundle; hypodermis of monocot stem; companion cell; collenchyma; sclerenchyma; Kranz anatomy; bulliform cells; casparian strip
+b02-03|glandular epithelium; compound epithelium; stratified epithelium; goblet cell; intercalated disc; loose connective tissue; tissue of frog
+b03-01|endomembrane system; membrane bound organelle; cristae; ribosomal subunit; cell inclusions; prokaryotic cell wall; dictyosome
+b03-02|protein portion of an enzyme; apoenzyme; prosthetic group; enzyme substrate complex; competitive inhibitor; allosteric regulation; peptide bond
+b03-03|pachytene; leptotene; diplotene; crossing over during prophase; metaphase plate; anaphase chromosome; G1 phase; cell plate formation
+b04-01|photorespiration; chlorophyll fluorescence; carbon fixation; Calvin cycle; C4 pathway; phosphoenolpyruvate carboxylase; photosynthetic electron transport
+b04-02|amphibolic pathway; Krebs cycle; oxidative phosphorylation; anaerobic glycolysis; respiratory quotient; pyruvate oxidation
+b04-03|leaf senescence; apical dominance; nutrient mobilisation; phytohormone; gibberellin; auxin; cytokinin; abscisic acid; plant growth regulator
+b05-01|common cold differs from pneumonia; carbon dioxide transport in blood; bicarbonate ions in blood; carbaminohaemoglobin; chloride shift; tidal volume; lung alveoli; oxyhaemoglobin dissociation
+b05-02|tricuspid valve; chordae tendinae; pulmonary artery; cardiac cycle; sinoatrial node; blood grouping; ventricular systole; heart valve
+b05-03|Bowman capsule; glomerular filtration; loop of Henle; renal medulla; counter current mechanism; nephron; osmotic gradient in kidney; urea excretion
+b05-04|sliding filament; sarcomere; neuromuscular junction; skeletal muscle contraction; myosin crossbridge; synovial joint
+b05-05|myelinated axon; saltatory conduction; depolarisation of neuron; action potential; synaptic transmission; spinal reflex
+b05-06|insulin secretion; glucagon; peptide hormone; why cannot insulin be given orally; endocrine gland; anterior pituitary; adrenocorticotropic; glucose transporter; thyroid hormone
+b06-01|embryo sac; double fertilisation; megaspore mother cell; egg apparatus; tapetum; pollen mother cell; pollination by insects; germination of pollen; seed without fertilisation
+b06-02|vas deferens; ejaculatory duct; seminal vesicle; Sertoli cells; corpus luteum; menstrual cycle; ovulation; implantation; colostrum; spermatogenesis
+b06-03|assisted reproductive technique; in vitro fertilisation; intrauterine device; oral contraceptive; medical termination of pregnancy
+b07-01|test cross; dihybrid cross; genetic variation; genotype frequency; incomplete dominance; linkage map; pedigree analysis; independent assortment; sex linked inheritance
+b07-02|lac operon; DNA replication fork; central dogma; genetic code; recombinant DNA structure; transcription unit; base pairing; tRNA anticodon; Okazaki fragment
+b07-03|evidence for evolution; Hardy Weinberg; adaptive radiation; changes in allele frequency; convergent evolution; divergent evolution; analogous organ
+b08-01|innate immunity; cell mediated immunity; lymphoid organ; malaria parasite; dengue virus; immunoglobulin; antibody mediated; tumour cells; metastasis; carcinogen; AIDS
+b08-02|activated sludge; sewage treatment plant; microbes in household products; curd formation; antibiotics from microbe; methanogenic bacteria
+b09-01|selectable marker; recombinant colonies; gel electrophoresis; polymerase chain reaction; restriction endonuclease; amplification of DNA; vector cloning site
+b09-02|transgenic mice; transgenic animals; recombinant insulin; gene therapy; biopiracy; Bt cotton; genetically modified crop
+b10-01|death rate in population; population birth rate; population density; carrying capacity; exponential population growth; population interactions; mutualism; brood parasitism; competition exclusion
+b10-02|net primary productivity; gross primary productivity; ecosystem energy flow; ecological pyramid; standing crop; detritus food chain; succession; decomposition of litter
+b10-03|national park and species; conservation in natural habitat; sacred groves; population in situ conservation; threatened species; ex situ conservation; Red Data Book; biodiversity hotspot; alien species invasion
+bx1-01|ascent of sap; loss of water by transpiration; transpiration pull; water potential gradient; apoplast pathway; symplast pathway; root pressure
+bx1-02|mineral deficiency in plants; hydroponics; essential mineral nutrient; nitrogen fixation in root nodule
+bx1-03|secretion of gastric juice; intestinal absorption; digestion of protein; digestive enzyme; intestinal villi; pancreatic juice
+bx1-04|ley farming; crop rotation; legume pasture; animal husbandry; plant breeding for disease resistance
+bx1-05|climate change conference; greenhouse gas; ozone depletion; biological oxygen demand; biomagnification; eutrophication

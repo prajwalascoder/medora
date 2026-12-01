@@ -1,0 +1,236 @@
+{
+  "phase": 4,
+  "recordedAt": "2026-12-01T19:15:23+05:30",
+  "typescript": "passed in production fixture build",
+  "productionBuild": "passed",
+  "unit": {
+    "vitestPassed": 7,
+    "vitestFailed": 0,
+    "pythonPassed": 45,
+    "pythonWarnings": 5
+  },
+  "playwright": {
+    "passed": 14,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "chromium": 13,
+    "webkit": 1,
+    "transport": "HTTPS loopback with isolated MongoDB",
+    "cases": [
+      {
+        "title": "private registration, login, password rotation, profile, logout and role checks",
+        "suite": "api.spec.ts",
+        "status": "passed",
+        "durationMs": 650,
+        "browser": "Chromium"
+      },
+      {
+        "title": "catalog covers all sessions and archive filters include review-only items",
+        "suite": "api.spec.ts",
+        "status": "passed",
+        "durationMs": 264,
+        "browser": "Chromium"
+      },
+      {
+        "title": "image-first browser interaction, protected answers and bookmark / mistake analytics",
+        "suite": "api.spec.ts",
+        "status": "passed",
+        "durationMs": 1573,
+        "browser": "Chromium"
+      },
+      {
+        "title": "attempt snapshot, ownership, no answer leakage, section limits and concurrent submission",
+        "suite": "api.spec.ts",
+        "status": "passed",
+        "durationMs": 890,
+        "browser": "Chromium"
+      },
+      {
+        "title": "feasibility reports actual historical shortages and never substitutes",
+        "suite": "api.spec.ts",
+        "status": "passed",
+        "durationMs": 304,
+        "browser": "Chromium"
+      },
+      {
+        "title": "admin can compare source and add a version without promoting unresolved items",
+        "suite": "api.spec.ts",
+        "status": "passed",
+        "durationMs": 270,
+        "browser": "Chromium"
+      },
+      {
+        "title": "admin revisions cannot rewrite an active exam snapshot",
+        "suite": "api.spec.ts",
+        "status": "passed",
+        "durationMs": 597,
+        "browser": "Chromium"
+      },
+      {
+        "title": "student workspace, scientific sources, practice, timed paper and results across six viewports",
+        "suite": "phase4.spec.ts",
+        "status": "passed",
+        "durationMs": 7163,
+        "browser": "Chromium"
+      },
+      {
+        "title": "administrator review and student permission boundary",
+        "suite": "phase4.spec.ts",
+        "status": "passed",
+        "durationMs": 1242,
+        "browser": "Chromium"
+      },
+      {
+        "title": "downloaded practice, offline response replay and public cache boundary",
+        "suite": "phase4.spec.ts",
+        "status": "passed",
+        "durationMs": 941,
+        "browser": "Chromium"
+      },
+      {
+        "title": "WebKit mobile navigation and keyboard-accessible sign in",
+        "suite": "phase4.spec.ts",
+        "status": "passed",
+        "durationMs": 2251,
+        "browser": "WebKit"
+      },
+      {
+        "title": "private onboarding, timed practice, notes, tasks and real student analytics",
+        "suite": "phase4.spec.ts",
+        "status": "passed",
+        "durationMs": 1983,
+        "browser": "Chromium"
+      },
+      {
+        "title": "personal history filters, revision and notes stay scoped to the signed-in student",
+        "suite": "phase4.spec.ts",
+        "status": "passed",
+        "durationMs": 881,
+        "browser": "Chromium"
+      },
+      {
+        "title": "mobile scientific layout, labelled controls and dark theme accessibility scans",
+        "suite": "phase4.spec.ts",
+        "status": "passed",
+        "durationMs": 4321,
+        "browser": "Chromium"
+      }
+    ]
+  },
+  "viewports": [
+    [
+      320,
+      568
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      412,
+      915
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "physicalDevicesTested": false,
+  "axeViolations": {
+    "desktopOverview": 0,
+    "/library": 0,
+    "/settings": 0,
+    "/practice": 0,
+    "/mocks": 0,
+    "dark": 0
+  },
+  "captures": [
+    {
+      "path": "reports/phase4/screenshots/administrator-dashboard.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "3cdda52b61bac296f80ceafdba689c803c84d650756d7c1648d72ce76fa98a8a"
+    },
+    {
+      "path": "reports/phase4/screenshots/administrator-question-review.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "7ffe2b8374af95dc02ccf127670ce2a1e27588f611bfa3258520d5d9c7478f79"
+    },
+    {
+      "path": "reports/phase4/screenshots/desktop-dashboard.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "b6386dd4e7ce29fc132e88fdc4e56ad2c5278437d149e5579dbb080b40085c1c"
+    },
+    {
+      "path": "reports/phase4/screenshots/desktop-examination.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "f79259bec1654c1a874150dbfd7737e3b70c8f20280a6948b8db9927075cebc9"
+    },
+    {
+      "path": "reports/phase4/screenshots/desktop-mock-generator.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "bc36e56851631b1b9e2ca77d7849915c61d0e1b8970c625cc50158f2f3c5678e"
+    },
+    {
+      "path": "reports/phase4/screenshots/desktop-question-library.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "1353654a30d44cccb89f5ff0c9418b0688844669a633293ca3dd30a397e5e2a8"
+    },
+    {
+      "path": "reports/phase4/screenshots/desktop-question-practice.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c99e39079f40a04b8222a7fefc6953cf8aa8f786a7e89664cc1fe7ef794f755e"
+    },
+    {
+      "path": "reports/phase4/screenshots/desktop-results.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0bb7e0d17845888a607309a3f343b6541d8adb747e7232129c6a3c3921300314"
+    },
+    {
+      "path": "reports/phase4/screenshots/mobile-dashboard.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "22925ba23e2f64df1730e688eea6321af06fead314972c3861d22c6b2f34d6ca"
+    },
+    {
+      "path": "reports/phase4/screenshots/mobile-examination.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "11b0175c36c26c79455d08ed29e3c957fc15a8c2c99c3b9ef1c381c1af65acf0"
+    },
+    {
+      "path": "reports/phase4/screenshots/mobile-practice-centre.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "14a322087db289de334a0faaedf6c470653e2cec54a201d1db4cb5b304dcbfdc"
+    },
+    {
+      "path": "reports/phase4/screenshots/mobile-profile.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "d2c457b99794f36c73886c3ad79be3c66617c7f8a170cf279f1c66fea9c24b72"
+    },
+    {
+      "path": "reports/phase4/screenshots/mobile-question.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "08bdad47e731786bb6f45740fa5e05919a9a511d31c25924325a48c77d3b5110"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+# unit|track|class|chapter|topic|subtopics|dictionary terms|status|chapter aliases
+@|P01|Physics and Measurement|4
+P01||11|Units and Measurements|Units and measurement errors|Dimensional analysis;Significant figures;Error propagation;Least count|dimensional formula;dimensions of;dimensional analysis;significant figures;percentage error;absolute error;least count;measurement error;vernier calliper;screw gauge;SI units;fundamental quantities||Physical World and Measurement
+@|P02|Kinematics|4
+P02||11|Motion in a Straight Line|Motion in one dimension|Displacement;Relative velocity;Velocity–time graphs;Uniform acceleration|uniform acceleration;free fall;vertically upwards;velocity-time graph;displacement-time;average velocity;particle moves along x;relative velocity;retardation;distance travelled||
+P02||11|Motion in a Plane|Vectors and planar motion|Projectile motion;Uniform circular motion;Vector resolution|projectile;angle of projection;horizontal range;uniform circular motion;centripetal acceleration;vector product;scalar product;resultant vector||
+@|P03|Laws of Motion|4
+P03||11|Laws of Motion|Forces and momentum|Newton's laws;Friction;Impulse;Equilibrium;Banking of roads|coefficient of friction;smooth inclined plane;rough horizontal surface;impulse;Newton's law;normal reaction;pulley;banking;banked road;limiting friction;static friction;linear momentum||
+@|P04|Work, Energy and Power|4
+P04||11|Work, Energy and Power|Energy, work and collisions|Work–energy theorem;Spring energy;Power;Elastic collision|work done by;kinetic energy;conservative force;potential energy;power delivered;elastic collision;inelastic collision;spring constant;energy conservation;coefficient of restitution||
+@|P05|Rotational Motion|4
+P05||11|System of Particles and Rotational Motion|Centre of mass and rigid bodies|Moment of inertia;Angular momentum;Torque;Centre of mass|moment of inertia;radius of gyration;angular momentum;angular acceleration;rotating disc;centre of mass;center of mass;torque;parallel axis;perpendicular axis;rigid body||Rotational Motion
+@|P06|Gravitation|5
+P06||11|Gravitation|Gravity and orbital motion|Kepler's laws;Satellite orbits;Escape speed;Gravitational potential|escape velocity;escape speed;Kepler;gravitational potential;acceleration due to gravity;gravitational field;satellite;planet revolving;orbital velocity;geostationary;orbital period||
+@|P07|Properties of Solids and Liquids|5
+P07||11|Mechanical Properties of Solids|Elastic deformation|Stress and strain;Elastic moduli;Hooke's law|Young's modulus;bulk modulus;modulus of rigidity;stress-strain;Hooke's law;elastic limit;elasticity||
+P07||11|Mechanical Properties of Fluids|Fluid mechanics|Bernoulli's principle;Viscosity;Surface tension;Fluid statics|Bernoulli;streamline flow;surface tension;terminal velocity;Stokes law;viscosity;capillary rise;water flows;equation of continuity;Pascal law;buoyant force||
+P07||11|Thermal Properties of Matter|Heat and expansion|Calorimetry;Thermal expansion;Heat transfer;Phase changes|thermal expansion;coefficient of expansion;calorimeter;specific heat;latent heat;thermal conductivity;Stefan;Wien law;black body;Newton's law of cooling;heat transfer;linear coefficient||
+@|P08|Thermodynamics|5
+P08||11|Thermodynamics|Thermodynamic processes|First law;Second law;Isothermal process;Adiabatic process|adiabatic;isothermal;thermodynamic process;PV diagram;heat engine;Carnot;internal energy;refrigerator;first law of thermodynamics;cyclic process;isobaric||
+@|P09|Kinetic Theory of Gases|5
+P09||11|Kinetic Theory|Molecular model of gases|Equipartition;Degrees of freedom;Molecular speeds;Mean free path|root mean square speed;equipartition;degrees of freedom;mean free path;kinetic theory;ideal gas molecules;rms speed;Avogadro number||
+@|P10|Oscillations and Waves|5
+P10||11|Oscillations|Simple harmonic motion|Pendulum;Oscillatory energy;Phase;Spring oscillator|simple harmonic;simple pendulum;angular frequency;harmonic oscillator;SHM;damped oscillation;period of oscillation||
+P10||11|Waves|Sound and travelling waves|Stationary waves;Beats;Organ pipes;Wave speed|standing wave;stationary wave;organ pipe;beats;fundamental frequency;harmonic frequency;speed of sound;progressive wave;stretched string;longitudinal wave||
+@|P11|Electrostatics|5
+P11||12|Electric Charges and Fields|Electric fields and Gauss's law|Coulomb's law;Flux;Electric dipole;Charge distributions|Gauss law;Gauss's law;electric flux;Coulomb's law;electric dipole;uniformly charged;electric field due;point charges||
+P11||12|Electrostatic Potential and Capacitance|Potential and capacitance|Capacitor networks;Dielectrics;Stored energy;Potential|capacitance;capacitor;dielectric slab;equipotential;electrostatic potential;parallel plate;potential energy of charges||
+@|P12|Current Electricity|6
+P12||12|Current Electricity|DC circuits and transport|Ohm's law;Kirchhoff's rules;Resistivity;Bridge circuits|Kirchhoff;Wheatstone;metre bridge;meter bridge;drift velocity;internal resistance;resistivity;potential difference;resistors;series and parallel;electric current||
+@|P13|Magnetic Effects of Current and Magnetism|6
+P13||12|Moving Charges and Magnetism|Fields and forces from currents|Biot–Savart law;Ampere's law;Lorentz force;Galvanometer|Biot Savart;current carrying conductor;Lorentz force;Ampere's law;moving coil galvanometer;cyclotron;magnetic field at the centre;force on a charged particle;force between||
+P13||12|Magnetism and Matter|Magnetic materials and dipoles|Bar magnet;Magnetic susceptibility;Magnetic materials|bar magnet;magnetic dipole moment;magnetic susceptibility;diamagnetic;paramagnetic;ferromagnetic;magnetic declination||
+@|P14|Electromagnetic Induction and Alternating Currents|6
+P14||12|Electromagnetic Induction|Induction and inductance|Faraday's law;Lenz's law;Mutual induction;Eddy currents|induced emf;induced current;Faraday's law;Lenz law;magnetic flux;mutual inductance;self inductance;eddy currents;conducting loop||
+P14||12|Alternating Current|AC circuits and machines|Reactance;LCR resonance;Power factor;Transformer|alternating current;ac voltage;LCR circuit;power factor;transformer;current amplitude;reactance;resonance frequency;wattless current||
+@|P15|Electromagnetic Waves|6
+P15||12|Electromagnetic Waves|Wave properties and spectrum|Displacement current;Spectrum;Field relations|electromagnetic spectrum;electromagnetic wave;displacement current;microwaves;infrared rays;radio wave||
+@|P16|Optics|6
+P16||12|Ray Optics and Optical Instruments|Geometrical optics|Lenses and mirrors;Refraction;Prisms;Optical instruments|focal length;concave mirror;convex lens;refractive index;total internal reflection;angle of deviation;optical fibre;compound microscope;apparent depth;prism;thin lens||
+P16||12|Wave Optics|Interference, diffraction and polarization|Young's experiment;Single-slit diffraction;Polarization|Young's double slit;fringe width;interference pattern;coherent sources;diffraction;polarisation;polarization;Brewster;Huygens||
+@|P17|Dual Nature of Matter and Radiation|7
+P17||12|Dual Nature of Radiation and Matter|Photons and matter waves|Photoelectric effect;Photon momentum;De Broglie wavelength|photoelectric;stopping potential;work function;de Broglie;threshold frequency;photon and an electron;matter wave;photon momentum||
+@|P18|Atoms and Nuclei|7
+P18||12|Atoms|Atomic models and spectra|Rutherford scattering;Bohr model;Hydrogen spectra|Geiger-Marsden;alpha particle scattering;Bohr model;Bohr radius;excited state of hydrogen;Balmer;Lyman;hydrogen spectrum;radius of the orbit||
+P18||12|Nuclei|Nuclear structure and energy|Mass defect;Binding energy;Fission and fusion|binding energy;mass defect;nuclear reaction;nuclear fission;nuclear fusion;nuclear radius;mass number;Q value;isotopes||
+@|P19|Electronic Devices|7
+P19||12|Semiconductor Electronics|Semiconductors and logic|Diodes;Rectification;Zener regulation;Logic gates|Zener diode;logic gate;pn junction;p-n junction;rectifier;semiconductor;reverse bias;forward bias;depletion layer;photodiode;light emitting diode||
+@|P20|Experimental Skills|7
+P20||11|Physics Laboratory Work|Mechanics and measurement experiments|Vernier calibration;Screw gauge;Pendulum;Resonance tube|index correction;zero error;vernier scale;screw gauge experiment;resonance tube;simple pendulum experiment;Young modulus experiment;surface tension by capillary||
+P20||12|Physics Laboratory Work|Electricity and optical experiments|Meter bridge;Diode characteristics;Focal length experiments|diode characteristic;focal length experiment;galvanometer by half deflection;potentiometer experiment;meter bridge experiment;voltmeter and ammeter method||
+@|PX1|Historical Physics| 
+PX1||12|Communication Systems|Communication and modulation|Carrier waves;Modulation;Transmission bandwidth|amplitude modulation;modulation index;carrier wave;antenna height;communication system|historical|
+PX1||12|Semiconductor Electronics|Transistor circuits|Transistor action;Amplifier;Current gain|transistor action;common emitter;current gain;transistor amplifier;emitter-base junction|historical|
+PX1||12|Nuclei|Radioactive decay|Half-life;Activity;Decay law|half-life of radioactive;radioactive decay;decay constant;mean life of radioactive;radioactive nucleus|historical|
+@|C01|Some Basic Concepts in Chemistry|9
+C01||11|Some Basic Concepts of Chemistry|Stoichiometry and chemical composition|Mole concept;Limiting reagent;Empirical formulas|mole fraction;molar mass;limiting reagent;empirical formula;molecular formula;number of moles;stoichiometry;percentage composition;Avogadro||
+@|C02|Atomic Structure|9
+C02||11|Structure of Atom|Atomic theory and orbitals|Quantum numbers;Electronic configuration;Atomic spectra;Quantum model|quantum number;Hund's rule;Aufbau;Pauli exclusion;atomic orbital;electronic configuration;hydrogen spectrum;Heisenberg;orbital angular momentum||Atomic Structure
+@|C03|Chemical Bonding and Molecular Structure|9
+C03||11|Chemical Bonding and Molecular Structure|Bonds and molecular geometry|VSEPR;Hybridisation;Bond order;Hydrogen bonding;Polarity|hybridisation;hybridization;VSEPR;bond order;molecular orbital;bond angle;dipole moment;hydrogen bonding;Fajan;shape of molecule;bond length;isoelectronic||
+@|C04|Chemical Thermodynamics|9
+C04||11|Thermodynamics|Energy and spontaneity of reactions|Enthalpy;Entropy;Gibbs energy;Hess's law|Hess law;Hess's law;Gibbs free energy;enthalpy of formation;standard enthalpy;entropy change;bond enthalpy;spontaneous reaction;heat of combustion||Chemical Thermodynamics
+@|C05|Solutions|10
+C05||12|Solutions|Liquid solutions and colligative properties|Raoult's law;Osmosis;Henry's law;Freezing and boiling points|Raoult;Henry's law;osmotic pressure;colligative properties;elevation of boiling;depression in freezing;van't Hoff factor;ideal solution;azeotrope;molality||
+@|C06|Equilibrium|10
+C06||11|Equilibrium|Chemical equilibrium|Equilibrium constants;Reaction quotient;Le Chatelier's principle|equilibrium constant;Le Chatelier;reaction quotient;Kp and Kc;degree of dissociation||
+C06||11|Equilibrium|Ionic equilibrium|Acid–base equilibria;Buffers;Solubility product;Hydrolysis|buffer solution;solubility product;common ion effect;pH of;acid dissociation;acidic strength;conjugate base;Bronsted;hydrolysis of salt;ionisation constant||
+@|C07|Redox Reactions and Electrochemistry|10
+C07||11|Redox Reactions|Oxidation and reduction|Oxidation numbers;Redox balancing;Disproportionation|oxidation number;oxidation state;disproportionation;redox reaction;oxidising agent;reducing agent||
+C07||12|Electrochemistry|Electrochemical cells|Nernst equation;Electrolysis;Conductivity;Batteries|Nernst equation;standard electrode potential;electrochemical cell;galvanic cell;electrolysis;Faraday constant;molar conductivity;Kohlrausch;fuel cell;lead storage battery||
+@|C08|Chemical Kinetics|10
+C08||12|Chemical Kinetics|Reaction rates|Rate laws;Reaction order;Arrhenius equation;Half-life|rate constant;order of reaction;first order reaction;activation energy;Arrhenius;rate law;molecularity;half life of the reaction;zero order||
+@|C09|Classification of Elements and Periodicity|11
+C09||11|Classification of Elements and Periodicity in Properties|Periodic trends|Atomic and ionic size;Ionisation enthalpy;Electronegativity|ionization energy;ionisation enthalpy;electron gain enthalpy;atomic radius;ionic radius;electronegativity;periodic table;periodic property||
+@|C10|p-Block Elements|11
+C10||12|The p-Block Elements|Group trends and first-element anomalies|Groups 13–18;Electronic configurations;Anomalous behaviour|p block;group 13 elements;group 14 elements;group 15 elements;group 16 elements;group 17 elements;group 18 elements;first element of group||
+C10||12|The p-Block Elements|Named p-block compound reactions|Halogen compounds;Oxoacids;Hydrides|diborane;borax;xenon fluoride;interhalogen;oxoacid of chlorine;phosphorus pentachloride;contact process;ozone;silicones|partial|
+@|C11|d- and f-Block Elements|11
+C11||12|The d- and f-Block Elements|Transition and inner-transition elements|Transition trends;Permanganate and dichromate;Lanthanoid contraction|lanthanide contraction;lanthanoid contraction;actinoids;transition elements;potassium dichromate;potassium permanganate;unpaired electrons in ion;f-block;d-block||
+@|C12|Coordination Compounds|11
+C12||12|Coordination Compounds|Coordination chemistry|Ligands and nomenclature;Isomerism;Crystal field theory;Bonding|coordination compound;coordination number;ligand;crystal field;octahedral complex;Werner;spectrochemical series;chelation;geometrical isomerism;organometallic compound||
+@|C13|Purification and Characterisation of Organic Compounds|11
+C13||11|Organic Chemistry: Some Basic Principles and Techniques|Purification and elemental analysis|Distillation;Chromatography;Crystallisation;Elemental detection|fractional distillation;steam distillation;chromatography;crystallisation;Lassaigne;Dumas method;Kjeldahl;Carius method;purification of organic||
+@|C14|Basic Principles of Organic Chemistry|12
+C14||11|Organic Chemistry: Some Basic Principles and Techniques|Structure and reactivity|Nomenclature;Stereochemistry;Electron effects;Reaction intermediates|IUPAC name;inductive effect;resonance effect;hyperconjugation;carbocation;carbanion;electrophile;nucleophile;optical isomers;chiral centre;tautomerism||General Organic Chemistry
+@|C15|Hydrocarbons|12
+C15||11|Hydrocarbons|Aliphatic and aromatic hydrocarbons|Alkenes;Alkynes;Benzene;Addition and substitution|Markovnikov;ozonolysis;peroxide effect;alkyne;acetylene;benzene ring;electrophilic aromatic substitution;aromaticity;Huckel;conformation of ethane;hydrocarbon||
+@|C16|Organic Compounds Containing Halogens|12
+C16||12|Haloalkanes and Haloarenes|Halogen derivatives|Nucleophilic substitution;Elimination;Haloarenes;Environmental effects|haloalkane;haloarene;alkyl halide;aryl halide;SN1;SN2;Finkelstein;Wurtz;chlorobenzene;chloroform||
+@|C17|Organic Compounds Containing Oxygen|12
+C17||12|Alcohols, Phenols and Ethers|Alcohol and phenol reactions|Alcohols;Phenols;Ethers|Williamson;Lucas test;phenol;ether;dehydration of alcohol;primary alcohol;Reimer Tiemann;Kolbe reaction||
+C17||12|Aldehydes, Ketones and Carboxylic Acids|Carbonyls and carboxylic acids|Aldol reaction;Cannizzaro reaction;Nucleophilic addition;Carboxylic acids|aldol;Cannizzaro;Tollens;Fehling;carbonyl group;aldehyde;ketone;carboxylic acid;Hell Volhard Zelinsky;esterification;iodoform||
+@|C18|Organic Compounds Containing Nitrogen|13
+C18||12|Amines|Amines and diazonium salts|Basicity;Preparations and tests;Diazotisation|amine;aniline;diazonium;carbylamine;Hinsberg;Gabriel phthalimide;Hofmann bromamide;diazotisation||
+@|C19|Biomolecules|13
+C19||12|Biomolecules|Chemical properties of biomolecules|Sugars;Proteins;Vitamins;Nucleic acids|reducing sugar;sucrose;maltose;glycosidic linkage;denaturation;peptide bond;zwitterion;essential amino acid;vitamin deficiency;nucleotide||
+@|C20|Principles Related to Practical Chemistry|13
+C20||12|Chemistry Laboratory Work|Practical chemistry|Salt analysis;Titration;Functional-group detection;Preparation|salt analysis;qualitative analysis;group reagent;confirmatory test;titration;phenolphthalein;methyl orange;Mohr's salt;potash alum;functional group test;enthalpy of neutralisation||
+@|CX1|Historical Chemistry|
+CX1||12|Solid State|Crystal solids|Unit cells;Crystal defects;Packing|unit cell;Schottky;Frenkel defect;BCC;FCC;packing efficiency;coordination number in crystal|historical|
+CX1||12|Surface Chemistry|Interfaces and materials|Adsorption;Colloids;Catalysis|Freundlich isotherm;adsorption isotherm;Tyndall effect;gold number;coagulation value;lyophobic sol;lyophilic sol;peptisation|historical|
+CX1||12|Polymers|Synthetic polymers|Polymerisation;Monomers;Rubbers|Buna-S;Buna-N;neoprene;nylon 6;Teflon;Bakelite;copolymer;vulcanisation;natural rubber|historical|
+CX1||12|Chemistry in Everyday Life|Drugs and cleansing agents|Therapeutic classes;Food additives;Detergents|antacid;tranquilizer;artificial sweetener;analgesic;antihistamine;cationic detergent;saccharin|historical|
+CX1||12|General Principles and Processes of Isolation of Elements|Metallurgy|Ore concentration;Metal extraction;Refining|froth flotation;leaching of ore;Mond process;van Arkel;Ellingham;blast furnace;zone refining|historical|Metallurgy
+CX1||11|Hydrogen|Hydrogen and water chemistry|Hydrides;Water hardness;Peroxides|heavy water;hardness of water;temporary hardness;hydrogen peroxide;ionic hydrides|historical|
+CX1||11|The s-Block Elements|Alkali and alkaline-earth compounds|Salts and industrial compounds;Group trends|s block elements;plaster of Paris;washing soda;Solvay process;diagonal relationship;quick lime|historical|
+CX1||11|Environmental Chemistry|Pollution chemistry|Smog;Atmospheric and water pollution|photochemical smog;acid rain;green chemistry;biochemical oxygen demand;ozone depletion|historical|
+CX1||11|States of Matter|Gases and liquids|Gas laws;Real gases|van der Waals equation;compressibility factor;critical temperature;Boyle's law;real gas|historical|
+@|B01|Diversity in Living World|15
+B01|Botany|11|The Living World|Taxonomy and systematics|Nomenclature;Species;Taxonomic ranks|binomial nomenclature;taxonomic hierarchy;taxonomical hierarchy;species concept;taxon;taxonomic category;systematics;botanical name;scientific name||
+B01|Botany|11|Biological Classification|Microbes and kingdoms|Monera;Protista;Fungi;Lichens;Viruses and viroids|five kingdom;Monera;Protista;lichen;viroid;cyanobacteria;archaebacteria;diatoms;dinoflagellates;euglenoids;Ascomycetes;Basidiomycetes;Phycomycetes;slime mould;mycoplasma;virus;fungi||
+B01|Botany|11|Plant Kingdom|Plant groups and life cycles|Algae;Bryophytes;Pteridophytes;Gymnosperms|bryophytes;pteridophytes;gymnosperms;Chlorophyceae;Phaeophyceae;Rhodophyceae;liverwort;mosses;Selaginella;Pinus;Cycas;heterospory;prothallus;green algae||
+B01|Zoology|11|Animal Kingdom|Animal classification|Non-chordates;Chordates;Animal body plans|nonchordates;chordates;Porifera;Cnidaria;Coelenterata;Platyhelminthes;Annelida;Arthropoda;Mollusca;Echinodermata;Hemichordata;Urochordata;Cephalochordata;Reptilia;cartilaginous fish;coelom;radial symmetry||
+@|B02|Structural Organisation in Animals and Plants|15
+B02|Botany|11|Morphology of Flowering Plants|Plant organs and families|Root and stem modifications;Inflorescence;Floral features;Fruits and seeds|inflorescence;racemose;cymose;aestivation;placentation;floral formula;phyllotaxy;Fabaceae;Malvaceae;Brassicaceae;cruciferae;compositae;graminae;monocot seed;modification of stem||
+B02|Botany|11|Anatomy of Flowering Plants|Plant tissues and anatomy|Meristems;Vascular tissue;Root and stem anatomy;Leaf anatomy|meristem;vascular bundle;xylem;phloem;pericycle;endodermis;stomata;parenchyma;sclerenchyma;collenchyma;cambium;dicot stem;monocot root||
+B02|Zoology|11|Structural Organisation in Animals|Animal tissues and frog anatomy|Epithelial tissue;Connective tissue;Frog organ systems|epithelial tissue;connective tissue;areolar tissue;chondrocyte;goblet cells;frog;Rana;intercalated discs;columnar epithelium||
+@|B03|Cell Structure and Function|15
+B03|Botany|11|Cell: The Unit of Life|Cell organization and organelles|Cell envelope;Endomembrane system;Nucleus;Organelles|Golgi;endoplasmic reticulum;lysosome;mitochondria;ribosome;plastid;centrioles;cell membrane;cell wall;prokaryotic;cytoskeleton;microtubules;nucleolus;endomembrane system||
+B03|Botany|11|Biomolecules|Biomolecules and enzymes|Carbohydrates;Proteins;Lipids;Nucleic acids;Enzyme kinetics|enzyme activity;enzyme substrate;enzyme inhibitor;competitive inhibition;acid insoluble;primary metabolites;secondary metabolites;protein structure;phospholipid;biomolecule;polysaccharide;Michaelis||
+B03|Botany|11|Cell Cycle and Cell Division|Cell division and its phases|Cell cycle;Mitosis;Meiosis;Recombination stages|cell cycle;mitosis;meiosis;prophase;metaphase;anaphase;telophase;pachytene;zygotene;diplotene;diakinesis;synaptonemal complex;cytokinesis||
+@|B04|Plant Physiology|15
+B04|Botany|11|Photosynthesis in Higher Plants|Photosynthesis and carbon fixation|Photosystems;Calvin cycle;C4 pathway;Photorespiration|Calvin cycle;RuBisCO;photosystem;photophosphorylation;photorespiration;Kranz anatomy;Hatch Slack;C4 pathway;C3 plant;dark reaction;reaction centre;accessory pigments;photosynthesis||
+B04|Botany|11|Respiration in Plants|Cellular respiration|Glycolysis;TCA cycle;Electron transport;Fermentation|glycolysis;Krebs cycle;TCA cycle;electron transport system;respiratory quotient;oxidative phosphorylation;alcoholic fermentation;amphibolic;pyruvic acid||
+B04|Botany|11|Plant Growth and Development|Plant development and regulators|Growth phases;Differentiation;Plant hormones|abscisic acid;gibberellin;auxin;cytokinin;ethylene;apical dominance;dedifferentiation;redifferentiation;bolting;plant growth regulator;seed germination||
+@|B05|Human Physiology|16
+B05|Zoology|11|Breathing and Exchange of Gases|Respiratory physiology|Breathing mechanics;Gas transport;Lung volumes;Disorders|tidal volume;vital capacity;alveoli;oxyhaemoglobin;oxygen dissociation curve;emphysema;residual volume;respiratory volume;transport of carbon dioxide;intrapulmonary pressure||
+B05|Zoology|11|Body Fluids and Circulation|Cardiovascular physiology|Blood and lymph;Cardiac cycle;ECG;Circulation|cardiac cycle;cardiac output;double circulation;electrocardiogram;atrioventricular;bundle of His;blood coagulation;lymph;heart rate;ventricle;erythrocytes;blood group||
+B05|Zoology|11|Excretory Products and Their Elimination|Renal physiology and excretion|Nephron;Countercurrent mechanism;Regulation;Excretion modes|nephron;Henle;glomerulus;glomerular filtration;Bowman;ureotelic;uricotelic;ammonotelic;osmoregulation;dialysis;reabsorption in;collecting duct;renin||
+B05|Zoology|11|Locomotion and Movement|Skeletal and muscle physiology|Sarcomere;Muscle contraction;Skeleton;Joints|sarcomere;myosin;actin filament;sliding filament;H zone;troponin;muscle contraction;synovial joint;myasthenia;osteoporosis;skeletal muscle||
+B05|Zoology|11|Neural Control and Coordination|Neural signaling and organization|Neurons;Action potential;Synapses;Nervous system|neuron;synapse;nerve impulse;resting potential;depolarisation;repolarisation;myelin;nodes of Ranvier;central nervous system;cerebellum;axon;neurotransmitter||
+B05|Zoology|11|Chemical Coordination and Integration|Endocrine regulation|Glands;Hormones;Hormone action;Disorders|pituitary;thyroid;parathyroid;hypothalamus;adrenal;endocrine;insulin;glucagon;melatonin;thymosin;ACTH;acromegaly;Addison;hormone receptor||
+@|B06|Reproduction|17
+B06|Botany|12|Sexual Reproduction in Flowering Plants|Angiosperm reproduction|Gametophytes;Pollination;Double fertilisation;Seeds|embryo sac;microsporogenesis;megasporogenesis;double fertilisation;double fertilization;endosperm;pollen-pistil;pollination;apomixis;polyembryony;parthenocarpy;tapetum;synergid;non-albuminous||
+B06|Zoology|12|Human Reproduction|Human reproductive physiology|Gametogenesis;Menstrual cycle;Implantation;Pregnancy|spermatogenesis;oogenesis;menstrual cycle;corpus luteum;blastocyst;implantation;parturition;placenta;lactation;seminiferous tubules;Leydig cells;acrosome;ovulation||
+B06|Zoology|12|Reproductive Health|Reproductive health and technologies|Contraception;STIs;Assisted reproduction;Screening|contraception;intrauterine device;amniocentesis;medical termination of pregnancy;infertility;ZIFT;GIFT;IVF;vasectomy;tubectomy;sexually transmitted||
+@|B07|Genetics and Evolution|17
+B07|Botany|12|Principles of Inheritance and Variation|Classical genetics|Mendelian ratios;Linkage;Sex determination;Genetic disorders|Mendel;test cross;dihybrid cross;monohybrid;incomplete dominance;codominance;pleiotropy;linkage;crossing over;polygenic;colour blindness;haemophilia;Klinefelter;Turner syndrome;Down syndrome;pedigree||
+B07|Botany|12|Molecular Basis of Inheritance|Molecular genetics|DNA structure;Replication;Gene expression;Genomics|DNA replication;DNA polymerase;Hershey;Meselson;central dogma;genetic code;codon;lac operon;transcription;translation;Okazaki;DNA fingerprinting;human genome project;nucleosome;anticodon||
+B07|Zoology|12|Evolution|Evolutionary processes and evidence|Selection;Origin of life;Population genetics;Human evolution|natural selection;genetic drift;Hardy Weinberg;adaptive radiation;homologous organs;analogous organs;Darwin;Miller experiment;evolution;Neanderthal;convergent evolution;divergent evolution||
+@|B08|Biology and Human Welfare|17
+B08|Zoology|12|Human Health and Disease|Diseases and immunity|Pathogens;Immune response;Cancer and AIDS;Substance use|antibody;antigen;lymphoid organs;immunity;malaria;Plasmodium;typhoid;ascariasis;filariasis;ringworm;HIV;AIDS;metastasis;vaccination;interferon;opioid;dengue||
+B08|Botany|12|Microbes in Human Welfare|Beneficial microbes|Food production;Sewage;Biogas;Biocontrol|methanogen;biogas;sewage treatment;activated sludge;biocontrol;biofertilizer;biofertiliser;Lactobacillus;Saccharomyces;Trichoderma;streptokinase;statins;citric acid production||
+@|B09|Biotechnology and Its Applications|18
+B09|Botany|12|Biotechnology: Principles and Processes|Biotechnology concepts|Recombinant DNA concepts;Cloning vectors;Separation concepts|recombinant DNA;restriction enzyme;cloning vector;plasmid;gel electrophoresis;polymerase chain reaction;bioreactor;selectable marker;DNA ligase;origin of replication||
+B09|Botany|12|Biotechnology and Its Applications|Agriculture, health and biosafety|Transgenic organisms;Therapeutic applications;Biosafety|Bt cotton;cry gene;RNA interference;recombinant insulin;gene therapy;transgenic;biopiracy;biopatent;genetically modified||
+@|B10|Ecology and Environment|18
+B10|Botany|12|Organisms and Populations|Population ecology|Population growth;Age structure;Species interactions|population interaction;mutualism;commensalism;predation;parasitism;carrying capacity;logistic growth;age pyramid;population density;interspecific;brood parasitism||
+B10|Botany|12|Ecosystem|Ecosystem processes|Ecological pyramids;Productivity;Decomposition;Energy flow|ecological pyramid;pyramid of numbers;detritus;decomposition;gross primary productivity;net primary productivity;trophic level;food chain;food web;ten percent law;standing crop||
+B10|Botany|12|Biodiversity and Conservation|Biodiversity patterns and protection|Species diversity;Extinction;In situ and ex situ conservation|biodiversity hotspot;species area relationship;Red Data Book;extinction;sacred grove;ex situ conservation;in situ conservation;endangered species;biosphere reserve;species richness||
+@|BX1|Historical Biology|
+BX1|Botany|11|Transport in Plants|Plant transport mechanisms|Water potential;Translocation;Transpiration|water potential;transpiration pull;pressure flow hypothesis;apoplast;symplast;root pressure;ascent of sap|historical|
+BX1|Botany|11|Mineral Nutrition|Plant mineral nutrition|Mineral deficiency;Nitrogen fixation;Hydroponics|mineral deficiency in plants;hydroponics;chlorosis;nitrogenase;nitrogen fixation;essential mineral element|historical|
+BX1|Zoology|11|Digestion and Absorption|Human digestion|Digestive enzymes;Absorption;Alimentary canal|pepsin;trypsin;chymotrypsin;alimentary canal;villi;gastric juice;secretin;digestion of protein;pancreatic juice|historical|
+BX1|Zoology|12|Strategies for Enhancement in Food Production|Agricultural production|Animal husbandry;Plant breeding;Tissue culture|animal husbandry;apiculture;outcrossing;MOET;single cell protein;plant breeding;micropropagation;somatic hybridisation|historical|
+BX1|Botany|12|Environmental Issues|Environmental pollution and succession|Pollution;Environmental management;Ozone depletion|eutrophication;biomagnification;ozone depletion;electrostatic precipitator;ecological succession;greenhouse effect|historical|
+BX1|Zoology|11|Neural Control and Coordination|Sensory organs|Eye;Ear|organ of Corti;cochlea;retina;rod cells;cone cells;semicircular canals;blind spot;fovea|partial|
+BX1|Zoology|11|Structural Organisation in Animals|Historical invertebrate anatomy|Earthworm;Cockroach|earthworm;cockroach;Malpighian tubules;Pheretima;Periplaneta;nephridia|partial|

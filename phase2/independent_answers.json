@@ -1,0 +1,12 @@
+[
+  {
+    "id": "neet-2026-re_examination-f0fb167f17ed52b7-001",
+    "source_sha256": "f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000",
+    "accepted_options": [
+      "B"
+    ],
+    "reviewer": "Phase 2 independent symbolic calculation",
+    "reference": "data/assets/questions/f0fb167f17ed52b78583ecc8fb936a7520bad6e35e14ca2db74b7cf50165b000/dpi-300/neet-2026-re_examination-f0fb167f17ed52b7-001-question-question-01-p2-293ed1bebfee.png",
+    "reasoning": "From the visible data, angular frequency is 2000 rad/s, L = 0.010 H, C = 25e-6 F, and R = 100 ohms. Inductive and capacitive reactances both equal 20 ohms, so the impedance magnitude is 100 ohms. Peak current is 220 V / 100 ohms = 2.2 A, option B."
+  }
+]

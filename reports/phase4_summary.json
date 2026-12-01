@@ -1,0 +1,103 @@
+{
+  "phase": 4,
+  "recordedAt": "2026-12-01T13:33:30+05:30",
+  "database": {
+    "provider": "Local MongoDB replica set",
+    "ready": true,
+    "version": "8.2.6"
+  },
+  "bank": {
+    "canonical": 6547,
+    "sessions": 36,
+    "years": 27
+  },
+  "readiness": {
+    "archive": 6547,
+    "practice": 6484,
+    "mock": 585,
+    "ai": 636,
+    "review": 5885
+  },
+  "evidence": {
+    "official": 195,
+    "publisher": 6541,
+    "unclassified": 4435,
+    "approvedGenerated": 0
+  },
+  "application": "Medora",
+  "verifiedAt": "2026-12-01T19:15:23+05:30",
+  "localUrl": "http://127.0.0.1:3000",
+  "databaseAssets": 58744,
+  "originalSourceIntegrity": {
+    "inventoryEntries": 36,
+    "sha256Matches": 36
+  },
+  "activeRoutes": {
+    "account": [
+      "/",
+      "/onboarding",
+      "/settings"
+    ],
+    "student": [
+      "/overview",
+      "/archive",
+      "/library",
+      "/practice",
+      "/practice/[sessionId]",
+      "/mocks",
+      "/exam/[attemptId]",
+      "/results/[id]",
+      "/ai-papers",
+      "/mistakes",
+      "/bookmarks",
+      "/revision",
+      "/planner",
+      "/analytics",
+      "/downloads"
+    ],
+    "admin": [
+      "/admin",
+      "/admin/review/[id]"
+    ],
+    "pwa": [
+      "/manifest.webmanifest",
+      "/sw.js",
+      "/offline.html"
+    ]
+  },
+  "fullNeetBlueprint": {
+    "requested": 180,
+    "assigned": 178,
+    "shortage": {
+      "Chemistry": 2
+    }
+  },
+  "pwa": {
+    "manifestVerified": true,
+    "offlinePracticeReplayVerified": true,
+    "privateCachePolicyVerified": true,
+    "physicalDeviceInstallVerified": false
+  },
+  "representativeHistoricalTests": {
+    "mathematics": "2026 re-examination Q1 source crop",
+    "graphicalOptions": "2026 re-examination Q4",
+    "crossPage": "2026 re-examination Q7",
+    "chemicalStructures": "2026 re-examination Q48 admin source"
+  },
+  "testReport": "reports/phase4_test_report.json",
+  "accessibilityReport": "reports/phase4_accessibility_report.md",
+  "screenshotDirectory": "reports/phase4/screenshots",
+  "screenshotCount": 13,
+  "openItems": [
+    "Physical iPhone and Android installation, offline relaunch and accessibility",
+    "Approved generated questions and tutor service",
+    "Advanced adaptive recommendations",
+    "Authorised source PDF and solutions exports",
+    "Automated password recovery",
+    "Per-item solving-time telemetry",
+    "Reviewed descriptions for image-only scientific content",
+    "Production deployment and Atlas verification"
+  ],
+  "publicDeployment": false,
+  "paidAiCalls": 0
+}

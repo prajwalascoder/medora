@@ -1,0 +1,12 @@
+# Session, question number, difficulty, rubric score, reviewed crop SHA-256, rationale
+main	7	moderate	58	902ff51c6ff92a92ddbae430e7665d969155231f13bfef3084cedc6f579292f6	Read the diagram, reduce the series and parallel branches, and distinguish branch charge from the total.
+main	51	hard	74	7e0ee91ea0c613341cac19973cebb186cc283b0886958692a53c86a30b80a061	Use two carbonyl tests to identify the starting functionality, then infer the oxidation product and verify its acidic behavior.
+main	81	moderate	60	936fdf3cd4713126a25951cd9f02e0abcaff670b4861dd161b998fc6c46fa036	Check separate concentration calculations and distinguish pressure, temperature and composition statements about solutions.
+re_examination	6	moderate	61	8bac23edc289002bf95f48f80b57be02fa019508977b32be3814ff648f72cca3	Apply the equal-mass elastic collision result, then convert the bob's post-collision kinetic energy to a height.
+re_examination	17	moderate	62	6be3d7de64175268581e50c79a1fb8cccb5dfea8f728c111ab4cad705a54face	Recognize the exterior field of a spherical charge and relate the potential difference to the particle's speed.
+re_examination	22	hard	71	b621b6e7c05a5cefd9a14ba6b7485f7698c6f8b6a0c306aa39136f43d7b1f0f1	Find the intermediate image, account for the lens separation, and use a virtual object and the signed focal length at the second lens.
+re_examination	32	hard	75	e5a95b5c476e3cf55c88ee19afcbaa0ecb01f5974adc6a124ee7dd848ed1d30f	Compute the current split, infer the magnetic direction of each semicircle, and superpose the opposing field contributions.
+re_examination	34	hard	72	630642551aae94fc3c5a38175d7efc34899ee5eb0d7125216b1a4d8b76e18708	Derive the effective restoring force from the change in buoyancy and use its density dependence in the period ratio.
+re_examination	37	hard	69	4fb8846f2af151a87a10eb6da279bde8ab8ee6934a0bbc45ef8db1b00f77a2e3	Combine continuity and Bernoulli equations to find the speed, then calculate volumetric flow with consistent units.
+re_examination	56	moderate	62	aa53af1be504ca7ebf71a5a94f3b090d385bf7a5abf838bbf651d4f83d008976	Read the logarithmic intercept from the plot, convert the activation-energy units and rearrange the Arrhenius equation.
+re_examination	89	hard	69	812c8ccc8501e6eeb70d5648a0677fc8143f7d7cc64082db9dd86d0ef9d8a748	Infer the equilibrium constant from the ratio, derive standard Gibbs energy and combine it with enthalpy at absolute temperature.
