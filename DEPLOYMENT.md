@@ -10,7 +10,11 @@ Vercel serves the Next.js website. Railway runs the Next.js API and validates se
 
 ## Railway API service
 
-Connect the GitHub repository to the Railway service and use the directory containing `package.json`. Use Node.js 24 to match the tested runtime. Set the build command to `npm run build` and the start command to the following. Configure the health-check path as `/api/health` and generate a public HTTPS domain for Vercel to reach. [Railway start commands](https://docs.railway.com/deployments/troubleshooting/no-start-command-could-be-found) · [Railway health checks](https://docs.railway.com/deployments/healthchecks) · [Railway public networking](https://docs.railway.com/networking/public-networking)
+Open the backend service card from the Railway project canvas. Under **Settings → Source**, connect the GitHub repository and leave the root at the directory containing `package.json`. Use Node.js 24 to match the tested runtime. Railpack can detect the build and start scripts automatically. Configure the health-check path as `/api/health` and generate a public HTTPS domain for Vercel to reach. [Railway service source](https://docs.railway.com/services) · [Railpack detection](https://railpack.com/languages/node/) · [Railway health checks](https://docs.railway.com/deployments/healthchecks) · [Railway public networking](https://docs.railway.com/networking/public-networking)
+
+If you need a build override, set it to `npm run build`. With the Railway CLI linked to the project and environment, you can stage it with `railway environment edit --stage --service-config YOUR_SERVICE build.buildCommand "npm run build"`, then review and apply the staged change in Railway. Replace `YOUR_SERVICE` with the backend service name. [Railway CLI environment settings](https://docs.railway.com/cli/environment)
+
+If you need a start override, use the following command.
 
 ```sh
 npm run start -- --hostname 0.0.0.0 --port "$PORT"
